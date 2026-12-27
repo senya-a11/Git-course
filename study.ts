@@ -1,0 +1,6 @@
+const minutesByDay: number[] = [20, 0, 35, 15];
+let total: number = 0;
+for (const minutes of minutesByDay) {
+  total = total + minutes;
+}
+console.log("Всего минут:", total);
