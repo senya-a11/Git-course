@@ -38,7 +38,7 @@ Playground, создайте первый собственный коммит и
 
 const minutesByDay: number[] = [20, 0, 35, 15]
 let total: number = 0
-for (const minutes of minutesByDay) {total = total + minutes}
+for (const minutes of minutesByDay) { total = total + minutes }
 console.log("Всего минут:", total)
 
 /*
@@ -160,10 +160,9 @@ cd git-start-check
 git status
 git log --oneline -5
 ls -a
-*/
 
 
-/* В10  Git сообщил not a git repository. Что следует проверить первым и почему не стоит сразу 
+В10  Git сообщил not a git repository. Что следует проверить первым и почему не стоит сразу 
 выполнять git init в текущей папке? 
 
 --- Первым надо проверить в какой папке открыт терминал. git init делать не стоит, тк он создаст новый пустой репозиторий, никак не связанный с нужным проектом --- */
